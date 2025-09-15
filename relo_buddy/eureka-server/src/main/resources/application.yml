@@ -1,0 +1,25 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: eureka-server
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+
+#root logging
+logging:
+  level:
+    #root: INFO
+
+   # org:
+   #springframework:
+   #   web: ERROR
+
+    com:
+      rlb: ERROR
+  file:
+    name: D:\eureka.log
